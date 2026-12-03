@@ -4,7 +4,7 @@ CR-GS SLAM is a robust joint geometric–photometric registration framework for 
 
 If you use CR-GS SLAM in your work, please cite the following paper:
 
-Gaia Borghi, Jo\˜ao Carlos Virgolino Soares, Claudio Semini, "**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in
+Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini, "**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in
 Degenerate Scenes**", arXiv preprint, 2026.
 
 ```bibtex
