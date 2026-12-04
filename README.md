@@ -8,7 +8,7 @@
     ·
     <a href="https://dls.iit.it/people-details/-/people/claudio-semini"><strong>Claudio Semini</strong></a>
 </p>
-  <h3 align="center"><a href="https://arxiv.org/abs/2612.06255">Paper</a> | <a href="">Project Page</a></h3>
+  <h3 align="center"><a href="https://arxiv.org/abs/2612.06255">Paper</a> | <a href="https://gaiab02.github.io/CR-GS-SLAM/">Project Page</a></h3>
   <div align="center"></div>
 </p>
 <p align="center">
